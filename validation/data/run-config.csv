@@ -1,0 +1,17 @@
+parameter,value
+seed,42
+duration_s,10
+queue_capacity_bytes,256000
+link_bandwidth_mbps,100
+one_way_propagation_delay_s,0.02
+traffic_intensity,0.75
+packet_size_bytes,1200
+control_interval_s,0.005
+target_delay_s,0.015
+severe_delay_s,0.03
+gain_proportional,0.12
+gain_integral,0.015
+gain_feedforward,0.015
+probability_max,0.5
+feedforward_cap,0.5
+ecn_enabled,0
