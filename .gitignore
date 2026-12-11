@@ -1,0 +1,32 @@
+# Builds and dependencies
+build/
+cmake-build-*/
+node_modules/
+dist/
+*.tsbuildinfo
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.so
+*.dll
+*.pdb
+*.ilk
+# Runtime outputs (curated validation/ remains tracked)
+output/
+viva-trace/
+visualizer/backend/.data/
+__pycache__/
+*.py[cod]
+*.log
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

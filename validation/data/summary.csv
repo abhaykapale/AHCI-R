@@ -1,0 +1,2 @@
+scenario,algorithm,offered_packets,transmitted_packets,aqm_drops,overflow_drops,drop_count,ecn_marks,throughput_mbps,packet_loss_rate,average_rtt_ms,p95_rtt_ms,average_queue_occupancy,max_queue_occupancy,link_utilization,mean_ahci_score,state_normal_fraction,state_warning_fraction,state_congested_fraction,state_severe_fraction
+burst,AHCI-R,86287,81100,4965,221,5186,0,77.856,0.0601017534507,42.0053782113,54.6249864604,0.0725862060625,0.9984375,0.778566532102,0.0123118879843,0.9215,0.0255,0.0265,0.0265
