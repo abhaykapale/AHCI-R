@@ -1,0 +1,8 @@
+node_modules/
+frontend/dist/
+backend/.data/
+backend/integration-*
+backend/health*.json
+backend/session*.json
+backend/status*.json
+*.log
